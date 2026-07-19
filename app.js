@@ -7,6 +7,8 @@ const app = express();
 app.set('view engine', 'hbs');
 app.set('views', path.join(__dirname, 'app_server/views'));
 
+hbs.registerPartials(path.join(__dirname, 'app_server/views/partials'));
+
 app.use(express.static(path.join(__dirname, 'public')));
 
 app.use('/', require('./app_server/routes/index'));

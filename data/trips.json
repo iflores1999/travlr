@@ -1,20 +1,32 @@
 [
-	{
-		"name": "Gale Reef",
-		"image": "reef1.jpg",
-		"description1": "Sed et augue lorem. In sit amet placerat arcu. Mauris volutpat ipsum ac justo mollis vel vestibulum orci gravida. Vestibulum sit amet porttitor odio. Nulla facilisi. Fusce at pretium felis.",
-		"description2": "Sed consequat libero ut turpis venenatis ut aliquam risus semper. Etiam convallis mi vel risus pretium sodales. Etiam nunc lorem ullamcorper vitae laoreet."
-	},
-	{
-		"name": "Dawson's Reef",
-		"image": "reef2.jpg",
-		"description1": "Integer magna leo, posuere et dignissim vitae, porttitor at odio. Pellentesque a metus nec magna placerat volutpat. Nunc nisi mi, elementum sit amet aliquet quis, tristique quis nisl.",
-		"description2": "Curabitur odio lacus, blandit ut hendrerit vulputate, vulputate at est. Morbi aliquet viverra metus eu consectetur. In lorem dui, elementum sit amet convallis ac, tincidunt vel sapien."
-	},
-	{
-		"name": "Claire's Reef",
-		"image": "reef3.jpg",
-		"description1": "Donec sed felis risus. Nulla facilisi. Donec a orci tellus, et auctor odio. Fusce ac orci nibh, quis semper arcu. Cras orci neque, euismod et accumsan ac, sagittis molestie lorem.",
-		"description2": "Proin odio sapien, elementum at tempor non. Vulputate eget libero. In hac habitasse platea dictumst. Integer purus justo, egestas eu consectetur eu, cursus in tortor."
-	}
+  {
+    "code": "GALR",
+    "name": "Gale Reef",
+    "length": "4 nights / 5 days",
+    "start": "2026-10-01",
+    "resort": "Gale Reef Resort",
+    "perPerson": "$1,199",
+    "image": "reef1.jpg",
+    "description": "Enjoy a relaxing tropical getaway at Gale Reef with beautiful ocean views, diving opportunities, and comfortable resort accommodations."
+  },
+  {
+    "code": "DAWR",
+    "name": "Dawson's Reef",
+    "length": "5 nights / 6 days",
+    "start": "2026-11-01",
+    "resort": "Dawson's Reef Resort",
+    "perPerson": "$1,399",
+    "image": "reef2.jpg",
+    "description": "Explore Dawson's Reef and experience clear tropical waters, colorful marine life, and a memorable island vacation."
+  },
+  {
+    "code": "CLAR",
+    "name": "Claire's Reef",
+    "length": "6 nights / 7 days",
+    "start": "2026-12-01",
+    "resort": "Claire's Reef Resort",
+    "perPerson": "$1,599",
+    "image": "reef3.jpg",
+    "description": "Discover Claire's Reef with spectacular underwater scenery, resort accommodations, and an unforgettable tropical adventure."
+  }
 ]

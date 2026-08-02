@@ -21,5 +21,4 @@ process.on('SIGINT', async () => {
     process.exit(0);
 });
 
-require('../app_server/models/travlr');
-// JavaScript source code
+require('../app_api/models/travlr');

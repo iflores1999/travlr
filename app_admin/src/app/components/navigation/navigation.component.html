@@ -1,0 +1,22 @@
+<nav class="navbar navbar-expand navbar-light bg-light">
+  <div class="container">
+    <a class="navbar-brand" routerLink="/">Travlr</a>
+
+    <div>
+      <a routerLink="/" class="nav-link d-inline-block">Trips</a>
+
+      <a *ngIf="!isLoggedIn()"
+         routerLink="/login"
+         class="nav-link d-inline-block">
+        Login
+      </a>
+
+      <a *ngIf="isLoggedIn()"
+         routerLink="/"
+         class="nav-link d-inline-block"
+         (click)="onLogout()">
+        Logout
+      </a>
+    </div>
+  </div>
+</nav>

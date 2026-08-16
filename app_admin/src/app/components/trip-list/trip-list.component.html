@@ -1,0 +1,55 @@
+<div class="container mt-4">
+
+  <h2>Travlr Trips</h2>
+
+  <button class="btn btn-success"
+          (click)="addTrip()">
+    Add Trip
+  </button>
+
+  <div class="row">
+
+    <div class="col-md-4 mb-4"
+         *ngFor="let trip of trips">
+
+      <div class="card h-100">
+
+        <img class="card-img-top"
+             [src]="'assets/' + trip.image"
+             [alt]="trip.name">
+
+        <div class="card-body">
+
+          <h5>{{ trip.name }}</h5>
+
+          <p>{{ trip.description }}</p>
+
+          <p>
+            <strong>Length:</strong>
+            {{ trip.length }}
+          </p>
+
+          <p>
+            <strong>Resort:</strong>
+            {{ trip.resort }}
+          </p>
+
+          <p>
+            <strong>Price:</strong>
+            {{ trip.perPerson }}
+          </p>
+
+          <button class="btn btn-primary btn-sm mt-3"
+                  (click)="editTrip(trip.code)">
+            Edit Trip
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
